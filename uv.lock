@@ -807,7 +807,7 @@ wheels = [
 
 [[package]]
 name = "remnawave-client"
-version = "3.4.11"
+version = "3.4.11.1"
 source = { editable = "." }
 dependencies = [
     { name = "adaptix" },

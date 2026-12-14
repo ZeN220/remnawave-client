@@ -8,5 +8,5 @@ __all__ = (
     "Remnawave",
 )
 
-__version__ = "3.4.11"
+__version__ = "3.4.11.1"
 API_VERSION = "3.4.11"
